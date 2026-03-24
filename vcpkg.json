@@ -1,0 +1,17 @@
+{
+  "name": "data-workbench",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "imgui",
+      "features": [
+        "glfw-binding",
+        "opengl3-binding"
+      ]
+    },
+    "implot",
+    "duckdb",
+    "nativefiledialog-extended",
+    "glfw3"
+  ]
+}
